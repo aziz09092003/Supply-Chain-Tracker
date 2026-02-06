@@ -1,0 +1,40 @@
+{
+  "name": "TrustChain Supply Chain Tracker",
+  "description": "Complete blockchain-based supply chain tracking dApp with QR codes",
+  "structure": {
+    "contracts": "Solidity smart contracts with Hardhat setup",
+    "server": "Node.js/Express backend with IPFS integration",
+    "client": "React frontend with wallet integration"
+  },
+  "features": [
+    "Blockchain tracking with Polygon",
+    "QR code generation and scanning",
+    "Role-based access control",
+    "IPFS metadata storage",
+    "Mobile PWA support",
+    "Multi-panel dashboard",
+    "Dispute management",
+    "Product recalls",
+    "Full shipment history",
+    "Customer verification"
+  ],
+  "tech_stack": {
+    "blockchain": ["Solidity", "Hardhat", "OpenZeppelin", "Polygon"],
+    "backend": ["Node.js", "Express", "Ethers.js", "IPFS", "MongoDB"],
+    "frontend": ["React", "Vite", "RainbowKit", "Wagmi", "Tailwind CSS"]
+  },
+  "next_steps": [
+    "1. Install dependencies: npm run install:all",
+    "2. Configure environment variables (.env files)",
+    "3. Deploy smart contracts to Amoy testnet",
+    "4. Update contract addresses in client/.env",
+    "5. Start backend server: cd server && npm run dev",
+    "6. Start frontend: cd client && npm run dev",
+    "7. Connect wallet and test the application"
+  ],
+  "documentation": [
+    "README.md - Project overview",
+    "SETUP_GUIDE.md - Detailed setup instructions",
+    "ARCHITECTURE.md - System architecture and design"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "trustchain-supply-tracker",
+  "version": "1.0.0",
+  "description": "Blockchain-based supply chain tracking dApp with QR codes",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "contracts"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install && cd ../contracts && npm install",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev:contracts": "cd contracts && npx hardhat node",
+    "test:contracts": "cd contracts && npx hardhat test",
+    "deploy:testnet": "cd contracts && npx hardhat run scripts/deploy.js --network amoy",
+    "build:client": "cd client && npm run build",
+    "start": "concurrently \"npm run dev:server\" \"npm run dev:client\""
+  },
+  "keywords": [
+    "blockchain",
+    "supply-chain",
+    "qr-code",
+    "ethereum",
+    "polygon",
+    "ipfs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
